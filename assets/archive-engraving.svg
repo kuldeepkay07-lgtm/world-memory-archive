@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" fill="none">
+  <defs>
+    <linearGradient id="paper" x1="72" y1="0" x2="690" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eee5d4"/><stop offset="1" stop-color="#d9c9ad"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="300" y1="160" x2="495" y2="370" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f6dfae"/><stop offset="1" stop-color="#d99274"/>
+    </linearGradient>
+    <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="3" r=".7" fill="#745d49" opacity=".2"/><circle cx="15" cy="17" r=".55" fill="#745d49" opacity=".16"/>
+    </pattern>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h720v900H0z"/>
+  <path fill="url(#grain)" d="M0 0h720v900H0z"/>
+  <circle cx="485" cy="278" r="107" fill="url(#sun)" opacity=".88"/>
+  <g stroke="#793f34" stroke-width="2" opacity=".68">
+    <path d="M82 661c78-104 140-138 218-105 60 25 105 73 172 45 57-24 98-102 174-95"/>
+    <path d="M83 681c78-104 140-138 218-105 60 25 105 73 172 45 57-24 98-102 174-95"/>
+    <path d="M81 700c85-89 149-117 223-85 62 27 110 67 169 38 61-30 106-87 173-76"/>
+    <path d="M105 726c82-65 144-75 205-52 75 29 117 52 180 19 53-28 91-57 142-53"/>
+    <path d="M102 748c82-65 144-75 205-52 75 29 117 52 180 19 53-28 91-57 142-53"/>
+    <path d="M104 771c87-53 149-56 211-36 66 21 117 40 177 9 52-28 92-43 136-34"/>
+    <path d="M360 520c15-115 50-182 105-231 38-34 72-45 107-52"/>
+    <path d="M379 526c13-100 46-158 89-198 34-31 65-41 99-47"/>
+    <path d="M360 522c-11-54-42-91-88-113-37-18-77-22-119-11"/>
+    <path d="M348 536c-8-40-32-66-67-83-32-16-68-18-108-8"/>
+    <path d="M89 825c115-27 224-20 331 0 76 14 139 13 209-8"/>
+    <path d="M104 843c115-27 224-20 331 0 76 14 139 13 209-8"/>
+  </g>
+  <g fill="#793f34" opacity=".78">
+    <circle cx="151" cy="251" r="3"/><circle cx="200" cy="222" r="2"/><circle cx="572" cy="136" r="3"/><circle cx="612" cy="194" r="2"/><circle cx="270" cy="310" r="2"/>
+  </g>
+  <g stroke="#793f34" stroke-width="1.5" opacity=".6">
+    <path d="M151 235v32M135 251h32M572 120v32M556 136h32M270 298v24M258 310h24"/>
+  </g>
+  <path d="M55 61h610M55 839h610" stroke="#793f34" stroke-opacity=".28"/>
+  <text x="57" y="46" fill="#793f34" font-family="Georgia,serif" font-size="12" letter-spacing="3">A PLACE TO KEEP THE DAYS</text>
+  <text x="57" y="872" fill="#793f34" font-family="Georgia,serif" font-size="12" letter-spacing="3">WORLD / PERSONAL ARCHIVE</text>
+</svg>

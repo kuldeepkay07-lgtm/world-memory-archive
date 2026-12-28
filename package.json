@@ -1,0 +1,50 @@
+{
+  "name": "world-memory-archive",
+  "version": "1.2.0",
+  "private": true,
+  "description": "World — a private, local-first memory archive for Windows and the web",
+  "author": "Kuldeep Ambedkar",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "pack:win": "electron-builder --win nsis --dir --publish never"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.kuldeepambedkar.world",
+    "productName": "World",
+    "electronDist": "node_modules/electron/dist",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "index.html",
+      "app.js",
+      "account.js",
+      "firebase-config.js",
+      "styles.css",
+      "assets/**/*",
+      "main.cjs",
+      "preload.cjs"
+    ],
+    "win": {
+      "icon": "assets/world.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "artifactName": "World-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}

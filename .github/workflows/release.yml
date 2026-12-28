@@ -1,0 +1,35 @@
+name: Build World for Windows
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  windows-installer:
+    runs-on: windows-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install build tools
+        run: npm install
+      - name: Build Windows installer
+        run: npm run pack:win
+      - name: Create GitHub release and upload installer
+        shell: pwsh
+        run: |
+          $version = node -p "require('./package.json').version"
+          $expectedTag = "v$version"
+          if ($env:GITHUB_REF_NAME -ne $expectedTag) {
+            throw "Tag must match package.json version: $expectedTag"
+          }
+          gh release create $env:GITHUB_REF_NAME "dist/World-Setup-$version.exe" --title "World $expectedTag" --generate-notes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
